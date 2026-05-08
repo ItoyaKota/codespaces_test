@@ -5,6 +5,9 @@ Java（Spring Boot）と React で構成された研修用アプリケーショ�
 - Docker Desktop（Compose v2 が使える状態）
 - make は不要。ローカル実行を行う場合のみ Java 21 / Maven、Node.js 20+ / npm が必要
 
+## GitHub Codespaces で起動する場合
+Codespaces でフロントエンドとバックエンドを別ターミナルで起動する場合は、[docs/codespaces.md](docs/codespaces.md) を参照してください。
+
 ## クイックスタート（Docker Compose）
 ```bash
 # リポジトリ直下で実行
